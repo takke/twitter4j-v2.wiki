@@ -46,4 +46,4 @@ $ ./gradlew clean test
 $ ./gradlew clean bintrayUpload
 ```
 
-- Release [package](https://bintray.com/takke/maven/twitter4j-v2) on bintray
+- Publish [package](https://bintray.com/takke/maven/twitter4j-v2) on bintray
