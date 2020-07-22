@@ -27,7 +27,8 @@ Release
 - Commit it
 ```bash
 $ git add build.gradle
-$ git commit "bump to X.Y.Z"
+$ git commit "bump to vX.Y.Z"
+```
 
 - git tag
 ```bash
