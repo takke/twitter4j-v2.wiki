@@ -1,5 +1,7 @@
 _sorry japanese only._
 
+設計方針など
+============
 
 `twitter4j-v2` は `Twitter API v2` を扱うための `Twitter4J` のアドオンモジュールです。
 
