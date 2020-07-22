@@ -39,6 +39,7 @@ $ git push --tags
 - Test
 ```bash
 $ ./gradlew clean test
+```
 
 - Release to bintray
 ```bash
