@@ -3,6 +3,9 @@ Build Instruction
 
 Guide for Twitter4J-v2 Developers / Contributors
 
+Build
+-----
+
 - makes ```jar```, ```javadoc.jar``` and ```sources.jar```
 
 ```bash
@@ -16,7 +19,7 @@ $ ./gradlew publishToMavenLocal
 
 
 Release
-=======
+-------
 
 - Modify version name
   - update ```versionName```  in [build.gradle](https://github.com/takke/twitter4j-v2/blob/master/build.gradle)
@@ -29,6 +32,7 @@ $ git commit "bump to X.Y.Z"
 - git tag
 ```bash
 $ git tag vX.Y.Z
+$ git push --tags
 ```
 
 - Test
