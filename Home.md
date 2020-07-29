@@ -162,3 +162,49 @@ Response Field Mapping
 | includes.polls.end_datetime | pollsMap[].endDatetime |
 | includes.polls.duration_minutes | pollsMap[].durationMinutes |
 | errors | - |
+
+
+### Twitter.getUsers <- [GET /labs/2/users](https://developer.twitter.com/en/docs/labs/tweets-and-users/api-reference/get-users)
+
+| Response field | UsersResponse |
+| id | users[].id |
+| created_at | users[].createdAt |
+| name | users[].name |
+| username | users[].username |
+| protected | users[].protected |
+| withheld | - |
+| withheld.country_codes | - |
+| withheld.scope | - |
+| location | users[].location |
+| url | users[].url |
+| description | users[].description |
+| verified | users[].verified |
+| entities | - |
+| entities.url | users[].urlEntities |
+| entities.url.start | users[].urlEntities[].start |
+| entities.url.end | users[].urlEntities[].end |
+| entities.url.url | users[].urlEntities[].url |
+| entities.url.expanded_url | users[].urlEntities[].expandedUrl |
+| entities.url.display_url | users[].urlEntities[].displayUtl |
+| entities.hashtags | - |
+| entities.hashtags.start | - |
+| entities.hashtags.end | - |
+| entities.hashtags.hashtag | - |
+| entities.mentions | - |
+| entities.mentions.start | - |
+| entities.mentions.end | - |
+| entities.mentions.username | - |
+| entities.cashtags | - |
+| entities.cashtags.start | - |
+| entities.cashtags.end | - |
+| entities.cashtags.cashtag | - |
+| entities.description | users[].descriptionEntity |
+| profile_image_url | users[].profileImageUrl |
+| public_metrics | users[].publicMetrics |
+| public_metrics.followers_count | users[].publicMetrics.followersCount |
+| public_metrics.following_count | users[].publicMetrics.followingCount |
+| public_metrics.tweet_count | users[].publicMetrics.tweetCount |
+| public_metrics.listed_count | users[].publicMetrics.listedCount |
+| pinned_tweet_id | users[].pinnedTweetId |
+| includes.tweets | tweetsMap |
+| errors | - |
