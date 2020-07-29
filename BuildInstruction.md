@@ -24,9 +24,11 @@ Release
 - Modify version name
   - update ```versionName```  in [build.gradle](https://github.com/takke/twitter4j-v2/blob/master/build.gradle)
 
+- Add entry to [CHANGELOG.md](https://github.com/takke/twitter4j-v2/blob/master/CHANGELOG.md)
+
 - Commit it
 ```bash
-$ git add build.gradle
+$ git add build.gradle CHANGELOG.md
 $ git commit "bump to vX.Y.Z"
 ```
 
