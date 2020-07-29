@@ -167,6 +167,7 @@ Response Field Mapping
 ### Twitter.getUsers <- [GET /labs/2/users](https://developer.twitter.com/en/docs/labs/tweets-and-users/api-reference/get-users)
 
 | Response field | UsersResponse |
+| --- | --- |
 | id | users[].id |
 | created_at | users[].createdAt |
 | name | users[].name |
