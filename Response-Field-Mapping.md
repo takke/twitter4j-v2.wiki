@@ -8,8 +8,8 @@
 | text | tweets[].text |
 | author_id | tweets[].authorId |
 | in_reply_to_user_id | - |
-| referenced_tweets.type(retweeted)  | - |
-| referenced_tweets.type(quoted)     | - |
+| referenced_tweets.type(retweeted)  | tweets[].retweetId |
+| referenced_tweets.type(quoted)     | tweets[].quotedTweetId |
 | referenced_tweets.type(replied_to) | tweets[].repliedToTweetId |
 | referenced_tweets.id | - |
 | referenced_tweets.id.author_id | - |
