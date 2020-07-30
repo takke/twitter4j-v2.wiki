@@ -11,8 +11,6 @@
 | referenced_tweets.type(retweeted)  | tweets[].retweetId |
 | referenced_tweets.type(quoted)     | tweets[].quotedTweetId |
 | referenced_tweets.type(replied_to) | tweets[].repliedToTweetId |
-| referenced_tweets.id | - |
-| referenced_tweets.id.author_id | - |
 | attachments | - |
 | attachments.media_keys | - |
 | attachments.poll_ids | tweets[].pollId |
