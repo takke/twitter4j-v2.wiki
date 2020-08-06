@@ -32,15 +32,15 @@ $ git add build.gradle CHANGELOG.md
 $ git commit "bump to vX.Y.Z"
 ```
 
+- Test
+```bash
+$ ./gradlew clean test
+```
+
 - git tag
 ```bash
 $ git tag vX.Y.Z
 $ git push --tags
-```
-
-- Test
-```bash
-$ ./gradlew clean test
 ```
 
 - Release to bintray
