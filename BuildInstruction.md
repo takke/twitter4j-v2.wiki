@@ -45,7 +45,7 @@ $ git push --tags
 
 - Release to bintray
 ```bash
-$ ./gradlew clean bintrayUpload
+$ ./gradlew clean :twitter4j-v2-support:bintrayUpload
 ```
 
 - Publish [package](https://bintray.com/takke/maven/twitter4j-v2) on bintray
