@@ -1,4 +1,4 @@
-## Twitter.getTweets <- [GET /labs/2/tweets](https://developer.twitter.com/en/docs/labs/tweets-and-users/api-reference/get-tweets)
+## Twitter.getTweets <- [GET /2/tweets](https://developer.twitter.com/en/docs/twitter-api/tweets/lookup/api-reference/get-tweets)
 
 
 | Response field | TweetsResponse |
@@ -141,7 +141,7 @@
 | errors | - |
 
 
-## Twitter.getUsers <- [GET /labs/2/users](https://developer.twitter.com/en/docs/labs/tweets-and-users/api-reference/get-users)
+## Twitter.getUsers <- [GET /2/users](https://developer.twitter.com/en/docs/twitter-api/users/lookup/api-reference/get-users)
 
 | Response field | UsersResponse |
 | --- | --- |
