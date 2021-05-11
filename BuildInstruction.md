@@ -3,6 +3,8 @@ Build Instruction
 
 Guide for Twitter4J-v2 Developers / Contributors
 
+Use `IntelliJ IDEA Community Edition`.
+
 Build
 -----
 
