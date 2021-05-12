@@ -55,8 +55,10 @@ $ cd ../
 // generate artifacts to `release_to_github_io/takke.github.io.git/maven/jp/takke/twitter4j-v2/...`
 $ ./gradlew clean publish -x test
 
+$ cd release_to_github_io/takke.github.io.git/
+$ git status
 $ git add maven
 $ git status
-$ git commit -m "twitter4j-v2 X.Y.Z"
+$ git commit -m "twitter4j-v2 vX.Y.Z"
 $ git push
 ```
