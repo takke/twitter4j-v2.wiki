@@ -45,9 +45,18 @@ $ git tag vX.Y.Z
 $ git push --tags
 ```
 
-- Release to bintray
+- Release to github.io
 ```bash
-$ ./gradlew clean :twitter4j-v2-support:bintrayUpload
-```
+$ mkdir release_to_github_io
+$ cd release_to_github_io
+$ git clone git@github.com:takke/takke.github.io.git
+$ cd ../
 
-- Publish [package](https://bintray.com/takke/maven/twitter4j-v2) on bintray
+// generate artifacts to `release_to_github_io/takke.github.io.git/maven/jp/takke/twitter4j-v2/...`
+$ ./gradlew clean publish -x test
+
+$ git add maven
+$ git status
+$ git commit -m "twitter4j-v2 X.Y.Z"
+$ git push
+```
