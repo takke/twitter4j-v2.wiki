@@ -4,6 +4,7 @@ twitter4j-v2 wiki
 - [Design Policy](./Design-Policy)
 - [BuildInstruction](./BuildInstruction)
 - [Response Field Mapping](./Response-Field-Mapping)
+- [How to develop](./How-to-develop)
 
 TODO
 ----
