@@ -9,7 +9,7 @@ twitter4j-v2 wiki
 TODO
 ----
 
-- raw json を取得する仕組みを thread local に配置する Twitter4J の形式に変更する -> v0.1.2 で完了
+- ~~raw json を取得する仕組みを thread local に配置する Twitter4J の形式に変更する -> v0.1.2 で完了~~
 - 下記パターンの検証
   - 絵文字の有無
   - URLリンクの有無
