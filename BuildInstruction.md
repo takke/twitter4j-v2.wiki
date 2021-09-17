@@ -68,3 +68,6 @@ $ git status
 $ git commit -m "twitter4j-v2 vX.Y.Z"
 $ git push
 ```
+
+- Check released files: 
+  - https://takke.github.io/maven/jp/takke/twitter4j-v2/twitter4j-v2-support/maven-metadata.xml
