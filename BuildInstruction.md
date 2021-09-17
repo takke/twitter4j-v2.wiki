@@ -58,7 +58,7 @@ $ cd release_to_github_io
 $ git pull
 $ cd ../
 
-// generate artifacts to `release_to_github_io/takke.github.io.git/maven/jp/takke/twitter4j-v2/...`
+# generate artifacts to `release_to_github_io/takke.github.io.git/maven/jp/takke/twitter4j-v2/...`
 $ ./gradlew clean publish -x test
 
 $ cd release_to_github_io/takke.github.io.git/
