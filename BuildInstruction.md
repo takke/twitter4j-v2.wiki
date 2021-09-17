@@ -47,9 +47,15 @@ $ git push --tags
 
 - Release to github.io
 ```bash
+# first time only
 $ mkdir release_to_github_io
 $ cd release_to_github_io
 $ git clone git@github.com:takke/takke.github.io.git
+$ cd ../
+
+# after the second time
+$ cd release_to_github_io
+$ git pull
 $ cd ../
 
 // generate artifacts to `release_to_github_io/takke.github.io.git/maven/jp/takke/twitter4j-v2/...`
