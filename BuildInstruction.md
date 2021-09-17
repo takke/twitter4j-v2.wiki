@@ -70,4 +70,5 @@ $ git push
 ```
 
 - Check released files: 
+  - https://github.com/takke/takke.github.io
   - https://takke.github.io/maven/jp/takke/twitter4j-v2/twitter4j-v2-support/maven-metadata.xml
