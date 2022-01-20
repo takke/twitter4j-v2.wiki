@@ -14,9 +14,9 @@ Build
 $ ./gradlew clean build -x test
 ```
 
-- mavenLocal : deploys to ```~/.m2/repository/jp/takke/twitter4j-v2/```.
+- mavenLocal : deploys to `deploy to ~/.m2/repository/io/github/takke/jp.takke.twitter4j-v2/`.
 ```bash
-$ ./gradlew publishToMavenLocal
+$ ./gradlew :twitter4j-v2-support:publishToMavenLocal
 ```
 
 
@@ -24,7 +24,7 @@ Release
 -------
 
 - Modify version name
-  - update ```versionName```  in [build.gradle](https://github.com/takke/twitter4j-v2/blob/master/build.gradle)
+  - update ```VERSION_NAME```  in [gradle.properties](https://github.com/takke/twitter4j-v2/blob/master/gradle.properties)
 
 - Add entry to [CHANGELOG.md](https://github.com/takke/twitter4j-v2/blob/master/CHANGELOG.md)
 
@@ -43,32 +43,19 @@ $ ./gradlew clean test
 ```bash
 $ git tag vX.Y.Z
 $ git push --tags
-```
-
-- Release to github.io
-```bash
-# first time only
-$ mkdir release_to_github_io
-$ cd release_to_github_io
-$ git clone git@github.com:takke/takke.github.io.git
-$ cd ../
-
-# after the second time
-$ cd release_to_github_io/takke.github.io.git/
-$ git pull
-$ cd ../../
-
-# generate artifacts to `release_to_github_io/takke.github.io.git/maven/jp/takke/twitter4j-v2/...`
-$ ./gradlew clean publish -x test
-
-$ cd release_to_github_io/takke.github.io.git/
-$ git status
-$ git add maven
-$ git status
-$ git commit -m "twitter4j-v2 vX.Y.Z"
 $ git push
 ```
 
+- Publish to staging
+```bash
+$ ./gradlew :twitter4j-v2-support:publish
+```
+
+- Release
+  - Visit https://s01.oss.sonatype.org/ and login
+  - See `Build Promotion` -> `Staging Repositories`
+  - Check it and click `Close` button, then click `Refresh` button, finally click `Release` button
+
 - Check released files: 
-  - https://github.com/takke/takke.github.io
-  - https://takke.github.io/maven/jp/takke/twitter4j-v2/twitter4j-v2-support/maven-metadata.xml
+  - https://repo1.maven.org/maven2/io/github/takke/jp.takke.twitter4j-v2/
+
