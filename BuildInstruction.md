@@ -59,3 +59,5 @@ $ ./gradlew :twitter4j-v2-support:publish
 - Check released files: 
   - https://repo1.maven.org/maven2/io/github/takke/jp.takke.twitter4j-v2/
 
+- Add to `Releases`
+  - https://github.com/takke/twitter4j-v2/releases
