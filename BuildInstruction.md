@@ -30,7 +30,7 @@ Release
 
 - Commit it
 ```bash
-$ git add build.gradle CHANGELOG.md
+$ git add gradle.properties CHANGELOG.md
 $ git commit -m "bump to vX.Y.Z"
 ```
 
