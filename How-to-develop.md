@@ -17,4 +17,3 @@
   - `OAuth2TokenProviderTest.createAuthorizeUrl` を実行し、認証URLを作り、ブラウザでそのURLにアクセスし、認可する。
   - リダイレクト後の URL から code を抽出し、`OAuth2TokenProviderTest.getAccessToken` にそれを記入し、実行する。
   - 実行結果から `accessToken` を見つけ、`twitter4j.properties` の `oauth2.accessToken` に設定する。
-- 以下、普通にテストを実行する。めんどくさい。
