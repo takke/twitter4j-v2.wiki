@@ -22,10 +22,6 @@
   - 実行結果から `accessToken` を見つけ、`twitter4j.properties` の `oauth2.accessToken` に設定する。
 
 
-## OAuth 2.0 User Context のテスト
-
-そのうち書きたい
-
 ## OAuth 2.0 Application-Only のテスト
 
 - Count 系(`CountsTest.kt`)などは `OAuth 2.0 Application-Only` 必須なので他とは準備方法が違う。
